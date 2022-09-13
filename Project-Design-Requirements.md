@@ -1,13 +1,11 @@
-### Project Design Requirements
-
-#### Project Overview
+### Project Overview
 This computational geometry package will support building mathematical objects in euclidean space and performing well-known algorithms in this space.
 
-#### User Requirements
+### User Requirements
 * Represent points, lines, and circles graphically.
 * Performs geometric algorithms using mathematical objects and represents the process graphically.
 
-#### System Requirements
+### System Requirements
 * Utilizes [pytest 7.1.3](https://docs.pytest.org/en/7.1.x/) and [pytest-xdist 2.5.0](https://docs.pytest.org/en/7.1.x/) to describe and ensure the desired functionality of the package.
 * Implements concepts from linear algebra.
 * Points, lines, and circles can be represented in any-dimensional space.
@@ -18,5 +16,5 @@ This computational geometry package will support building mathematical objects i
   * Largest empty circle: Given a set of points, find a largest circle with its center inside of their convex hull and enclosing none of them.
 * Graphically represent a 
 
-#### Stretch Goals
+### Stretch Goals
 * Required algorithms can be performed in any dimensional space so long as all points intersect with the same plane.
