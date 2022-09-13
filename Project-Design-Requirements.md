@@ -7,7 +7,7 @@ This computational geometry package will support building mathematical objects i
 
 ### System Requirements
 * Utilizes [pytest 7.1.3](https://docs.pytest.org/en/7.1.x/) and [pytest-xdist 2.5.0](https://docs.pytest.org/en/7.1.x/) to describe and ensure the desired functionality of the package.
-* Implements concepts from linear algebra.
+* Considers concepts from linear algebra.
 * Points, lines, and circles can be created in any-dimensional space and represented graphically in two-dimensional space.
 * Performs the following algorithms on a plane in space and is represented graphically:
   * Line segment intersection: Find the intersections between a given set of line segments.
