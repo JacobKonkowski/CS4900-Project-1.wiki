@@ -1,9 +1,7 @@
-### Git Workflow
-
-#### Pulling recent changes.
+### Pulling recent changes.
 1. `git pull`
 
-#### Starting work on an issue.
+### Starting work on an issue.
 2. Go to the issue's page.
 3. Make sure the issue is assigned to yourself in the 'Assignee' section.
 4. In the 'Development' section, click 'Create a branch' if one is not assigned or click the gear to link a branch if you already started. If a branch is already assigned, you can check out the branch with `git checkout BRANCH_NAME`.
@@ -11,12 +9,12 @@
    1. Milestone prefix can be found in square brackets in the milestone's name.
 6. Begin working on issue.
 
-#### How to commit changes
+### How to commit changes
 2. Check for unstaged changes: `git status`
 3. Add any unstaged changes to commit : `git add Dir1/Dir2/file.py`
 4. Create commit: `git commit -m 'Detailed Message'`
 
-#### How to push changes and create a pull request after changes have been commited.
+### How to push changes and create a pull request after changes have been commited.
 1. Make sure you are on your issue's branch with your commited changes.
 2. Rebase main's changes: `git rebase main`
    1. `error: cannot rebase: You have unstaged changes.`: Add and commit unstaged changes or run `git stash` to stash them for now.
@@ -40,5 +38,5 @@
 13. Review your changes and pull request.
 14. Click 'Create pull request'
 
-#### Merging a pull request
+### Merging a pull request
 1. Make sure at least 2 people on the team have reviewed and approved your changes. This is a requirement in the branch rules.
