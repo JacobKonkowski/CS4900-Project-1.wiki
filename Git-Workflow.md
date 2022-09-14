@@ -5,7 +5,7 @@
 2. Go to the issue's page.
 3. Make sure the issue is assigned to yourself in the 'Assignee' section.
 4. In the 'Development' section, click 'Create a branch' if one is not assigned or click the gear to link a branch if you already started. If a branch is already assigned, you can check out the branch with `git checkout BRANCH_NAME`.
-5. If a branch doesn't exist, create a new branch with the issue number and milestone prefix 'MILESTONE_PREFIX-####'.
+5. If a branch doesn't exist, create a new branch with `git checkout -b MILESTONE_PREFIX-####`.
    1. Milestone prefix can be found in square brackets in the milestone's name.
 6. Begin working on issue.
 
