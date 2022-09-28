@@ -3,4 +3,4 @@ This computational geometry package will support building mathematical objects i
 
 ### Class Diagram
 
-![Class Diagram](https://i.imgur.com/0KQlWb5.png)
+![Class Diagram](https://i.imgur.com/dLRJBS8.png)
